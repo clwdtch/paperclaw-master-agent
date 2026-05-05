@@ -1,0 +1,8 @@
+.DS_Store
+.env
+*.log
+out/
+memory/
+*.ogg
+*.wav
+*.mp3
